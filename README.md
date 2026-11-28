@@ -17,6 +17,34 @@ Edit Word, Excel, and PowerPoint documents, convert them to PDF through desktop 
 | PDF processing and review | Merge, split, rotate, compress losslessly, add watermarks, extract UTF-8 text, render PNGs, and verify page count and visual content. |
 | Searchable scans | Add a searchable text layer with the optional OCR dependencies. English and Simplified Chinese were verified in local acceptance. |
 
+## Demo
+
+In a local Windows Codex session, OfficeFlow converted **three Office files into three PDFs totaling seven pages**. Each source file had the same **SHA-256 hash and modification time** before and after export.
+
+### Call the Office Workflow skill in Codex
+
+Select **Office Workflow** from the Codex skill picker.
+
+[![Office Workflow highlighted in the Codex skill picker](docs/assets/demo-skill.png)](docs/assets/demo-skill.png)
+
+### Batch-export Office files to PDF
+
+Ask OfficeFlow to export the Word, Excel, and PowerPoint files in a folder through desktop Microsoft Office and check the resulting PDFs.
+
+[![Codex prompt invoking Office Workflow for native batch PDF export and verification](docs/assets/demo-output.png)](docs/assets/demo-output.png)
+
+### Compare native export fidelity
+
+The Word report and its PDF appear side by side. The exported page preserves the headings, paragraph layout, and table formatting shown in Word.
+
+[![Side-by-side view of the Word report and its native PDF export](docs/assets/demo-fidelity.png)](docs/assets/demo-fidelity.png)
+
+### Review automated quality checks
+
+OfficeFlow rendered and reviewed all seven pages across `Budget.pdf` (1), `Presentation.pdf` (4), and `Report.pdf` (2). The review flagged chart gridlines crossing labels in the Excel and PowerPoint exports and an Excel PDF page size that differed from the workbook's landscape Letter setting.
+
+[![Codex results with PDF page counts, layout findings, and matching source hashes and modification times](docs/assets/demo-result.png)](docs/assets/demo-result.png)
+
 ## Install on Windows
 
 Use a local Windows Codex session. Native export requires the activated desktop Office app for the format you are exporting. The initializer checks OfficeCLI, Python, PDF libraries, and optional OCR dependencies.

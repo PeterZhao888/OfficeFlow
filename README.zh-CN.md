@@ -6,6 +6,34 @@ OfficeFlow 是面向 Windows 本地 Codex 会话的 Office 和 PDF 插件。它�
 
 [English](README.md) · [下载 v1.0.0](https://github.com/PeterZhao888/OfficeFlow/releases/tag/v1.0.0) · [完整中文说明](plugins/officeflow/README.zh-CN.md) · [安装指南](plugins/officeflow/INSTALL.md)
 
+## Demo 演示
+
+在 Windows 本地 Codex 会话中，OfficeFlow 成功将 **3 个 Office 文件转换为 3 份 PDF，共 7 页**。导出前后，三个源文件的 **SHA-256 校验值和修改时间**均一致。
+
+### 在 Codex 中调用技能
+
+在 Codex 的技能列表中选择 **Office Workflow**。
+
+[![Codex 技能列表中选中的 Office Workflow](docs/assets/demo-skill.png)](docs/assets/demo-skill.png)
+
+### 批量将 Office 文件转为 PDF
+
+请 OfficeFlow 通过桌面 Microsoft Office 批量导出同一目录中的 Word、Excel 和 PowerPoint 文件，再检查生成的 PDF。
+
+[![在 Codex 中调用 Office Workflow 执行原生批量导出和检查的指令](docs/assets/demo-output.png)](docs/assets/demo-output.png)
+
+### 对照检查原生导出的排版
+
+并排查看 Word 报告与导出的 PDF，可以看到这一页保留了原文的标题、段落布局和表格样式。
+
+[![Word 报告与原生导出 PDF 的排版对照](docs/assets/demo-fidelity.png)](docs/assets/demo-fidelity.png)
+
+### 查看自动化质量检查结果
+
+OfficeFlow 渲染并检查了全部 7 页，其中 `Budget.pdf` 1 页、`Presentation.pdf` 4 页、`Report.pdf` 2 页。检查发现，Excel 和 PowerPoint 导出件中有图表网格线穿过数据标签，Excel 导出件的页面尺寸也与工作簿设置的横向 Letter 纸张尺寸不同。
+
+[![Codex 验收结果，包含各 PDF 页数、排版问题以及源文件校验值和修改时间的比对结论](docs/assets/demo-result.png)](docs/assets/demo-result.png)
+
 ## 安装
 
 从 GitHub Release 下载 `OfficeFlow-1.0.0.zip` 和 `SHA256SUMS.txt`。核对 ZIP 对应的 SHA-256 后，解压到固定目录。在解压根目录或本仓库根目录下，使用支持本地插件命令的 Codex CLI 执行下列命令。

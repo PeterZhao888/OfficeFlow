@@ -14,6 +14,7 @@
     <div class="wrap header-row">
       <a class="brand" href="index.html" aria-current="page"><img src="assets/officeflow.svg" alt="" width="36" height="36">OfficeFlow</a>
       <nav aria-label="Main">
+        <a href="#demo">Demo</a>
         <a href="#install">Install</a>
         <a href="support.html">Support</a>
         <a href="https://github.com/PeterZhao888/OfficeFlow">GitHub</a>
@@ -51,6 +52,44 @@
         <article><h3>Export with desktop Office</h3><p>Export single files or batches with Word, Excel, and PowerPoint. The exporter opens source documents read-only.</p></article>
         <article><h3>Process and review PDFs</h3><p>Merge, split, rotate, compress, watermark, and extract text. Render pages to check layout and verify page counts.</p></article>
         <article><h3>Make scans searchable</h3><p>Add a searchable text layer with optional OCR. English and Simplified Chinese were verified in local acceptance.</p></article>
+      </div>
+    </section>
+
+    <section class="demo-panel" id="demo" aria-labelledby="demo-title">
+      <div class="wrap section">
+        <h2 id="demo-title">Product demo</h2>
+        <p class="demo-summary">In a local Windows Codex session, OfficeFlow converted <strong>three Office files into three PDFs totaling seven pages</strong>. Each original had the same SHA-256 hash and modification time before and after export.</p>
+        <p class="demo-summary">Select any screenshot to view it at full size.</p>
+        <div class="demo-grid">
+          <figure class="demo-card">
+            <a class="demo-shot" href="assets/demo-skill.png"><img src="assets/demo-skill.png" alt="Office Workflow highlighted in the Codex skill picker" width="1363" height="679" loading="lazy"></a>
+            <figcaption>
+              <h3>Call the skill in Codex</h3>
+              <p>Select Office Workflow from the Codex skill picker.</p>
+            </figcaption>
+          </figure>
+          <figure class="demo-card">
+            <a class="demo-shot" href="assets/demo-output.png"><img src="assets/demo-output.png" alt="Codex prompt invoking Office Workflow for native batch PDF export and verification" width="1365" height="653" loading="lazy"></a>
+            <figcaption>
+              <h3>Batch-export Office files to PDF</h3>
+              <p>Use desktop Microsoft Office to export Word, Excel, and PowerPoint files in one run.</p>
+            </figcaption>
+          </figure>
+          <figure class="demo-card">
+            <a class="demo-shot" href="assets/demo-fidelity.png"><img src="assets/demo-fidelity.png" alt="Side-by-side view of the Word report and its native PDF export" width="1363" height="639" loading="lazy"></a>
+            <figcaption>
+              <h3>Compare native layout fidelity</h3>
+              <p>The PDF page preserves the Word report's headings, paragraph layout, and table formatting.</p>
+            </figcaption>
+          </figure>
+          <figure class="demo-card">
+            <a class="demo-shot" href="assets/demo-result.png"><img src="assets/demo-result.png" alt="Codex results with PDF page counts, layout findings, and matching source hashes and modification times" width="1359" height="648" loading="lazy"></a>
+            <figcaption>
+              <h3>Review automated quality checks</h3>
+              <p>OfficeFlow rendered and reviewed all seven pages. It flagged chart gridlines crossing labels in the Excel and PowerPoint exports and a mismatch with the Excel workbook's paper size setting.</p>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
