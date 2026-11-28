@@ -1,0 +1,35 @@
+OfficeFlow 1.0.0
+
+OfficeFlow-authored source, documentation, tests, and brand artwork are
+distributed under Apache-2.0.
+
+The native exporter uses Microsoft Office COM API signatures documented by
+Microsoft Learn. For reference attribution, see
+plugins/officeflow/skills/office-workflow/references/native-export.md.
+
+Separately installed software and data
+
+- Microsoft Office, Windows, Windows Script Host, and WinGet are governed by
+  their respective Microsoft terms. Native export uses licensed desktop Office.
+- OfficeCLI is Apache-2.0 with its own NOTICE. See
+  https://github.com/iOfficeAI/OfficeCLI.
+- Python is distributed under the Python Software Foundation and component
+  licenses.
+- pypdf is BSD-3-Clause.
+- pypdfium2 and PDFium carry BSD-3-Clause, Apache-2.0, and component licenses.
+- Pillow 13.0.0 is MIT-CMU per its distribution metadata.
+- ReportLab is distributed under BSD terms. Its declared dependencies include
+  Pillow and charset-normalizer (MIT).
+- Optional PyMuPDF and MuPDF are offered under AGPL-3.0 or an Artifex commercial
+  license. See the selected distribution for its component licenses and
+  notices, including those for the OCR engine.
+- Tesseract and tessdata_fast models are Apache-2.0.
+- Unicode watermarking can use a local font. Font embedding is subject to the
+  font's terms.
+
+The source and release packages include source files, documentation, original
+vector artwork, and, where applicable, synthetic test generators. Programs,
+Python wheels, OCR models, and font files are acquired separately.
+
+See plugins/officeflow/NOTICE for the notice included with the accepted
+plugin packages and release/LICENSE_AUDIT.md for the dependency review.

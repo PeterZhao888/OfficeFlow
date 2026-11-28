@@ -1,0 +1,36 @@
+OfficeFlow 1.0.0
+OfficeFlow-authored code, documentation and brand artwork are distributed under Apache-2.0.
+
+The native exporter is an original implementation using Microsoft Office COM API
+signatures from Microsoft Learn. Its reference list is in
+skills/office-workflow/references/native-export.md. The previous
+Export-OfficePdf.ps1 and Export-WordPdf.vbs have no verified redistribution grant
+and are excluded. They are neither loaded nor required by this version.
+
+The earlier OfficeCLI guide and Anthropic PDF documentation/helpers were
+distributed under their respective Apache-2.0 terms in 0.1.0. 1.0.0 ships
+OfficeFlow-authored reference pages in their place. The archived 0.1.0 ZIP
+retains the corresponding license and attribution files.
+
+Separately installed software and data
+
+- Microsoft Office, Windows and Windows Script Host: Microsoft terms and applicable
+  Office license. OfficeFlow invokes the local installation.
+- OfficeCLI: Apache-2.0 with its own NOTICE. See https://github.com/iOfficeAI/OfficeCLI.
+- Python: Python Software Foundation and component licenses.
+- pypdf: BSD-3-Clause.
+- pypdfium2 and PDFium: BSD-3-Clause, Apache-2.0 and component licenses.
+- Pillow 13.0.0: MIT-CMU, per the installed wheel's license metadata.
+- ReportLab: BSD terms. Its declared dependencies include Pillow and charset-normalizer
+  (MIT).
+- Optional PyMuPDF/MuPDF: AGPL-3.0 or Artifex commercial license. The installed
+  distribution supplies the OCR engine. Consult the selected wheel and its
+  dependency notices for all components and applicable terms.
+- Tesseract and tessdata_fast language models: Apache-2.0.
+- A local user's font may be used for Unicode watermarking. No font ships with
+  OfficeFlow. The user should have rights to embed the font in their PDF.
+
+OfficeFlow ZIPs include source, documents and original vector artwork. The user
+ZIP also contains synthetic test generators. The ZIPs contain no installed
+programs, Office install files, Python wheels, OCR models or third-party fonts.
+

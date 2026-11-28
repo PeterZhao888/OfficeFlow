@@ -1,0 +1,4 @@
+interface:
+  display_name: "Office Workflow"
+  short_description: "Edit Office files and process PDFs on Windows"
+  default_prompt: "Use $office-workflow to export an Office file and verify the PDF."

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OfficeFlow is a Windows Codex plugin for editing Office files, exporting native PDFs, and making scans searchable.">
+  <title>OfficeFlow · Office and PDF workflows for Windows</title>
+  <link rel="icon" href="assets/officeflow.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-current="page"><img src="assets/officeflow.svg" alt="" width="36" height="36">OfficeFlow</a>
+      <nav aria-label="Main">
+        <a href="#install">Install</a>
+        <a href="support.html">Support</a>
+        <a href="https://github.com/PeterZhao888/OfficeFlow">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Office and PDF workflows for Windows</h1>
+          <p class="lede">Edit Office files, export PDFs through desktop Microsoft Office, and make scanned pages searchable from a local Codex session.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/PeterZhao888/OfficeFlow/releases/tag/v1.0.0">Get OfficeFlow 1.0.0</a>
+            <a class="button secondary" href="#install">Installation steps</a>
+          </div>
+        </div>
+        <div class="example" aria-labelledby="example-title">
+          <h2 id="example-title">Example in Codex</h2>
+          <blockquote>Use OfficeFlow to export these Word, Excel, and PowerPoint files as separate PDFs. Render each PDF and check for clipped text.</blockquote>
+          <dl class="file-list">
+            <div><dt>Report.docx</dt><dd>Report.pdf</dd></div>
+            <div><dt>Budget.xlsx</dt><dd>Budget.pdf</dd></div>
+            <div><dt>Briefing.pptx</dt><dd>Briefing.pdf</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="features">
+      <h2 id="features">From Office drafts to checked PDFs</h2>
+      <div class="feature-grid">
+        <article><h3>Edit and validate</h3><p>Create, inspect, and update Word, Excel, and PowerPoint files with OfficeCLI.</p></article>
+        <article><h3>Export with desktop Office</h3><p>Export single files or batches with Word, Excel, and PowerPoint. The exporter opens source documents read-only.</p></article>
+        <article><h3>Process and review PDFs</h3><p>Merge, split, rotate, compress, watermark, and extract text. Render pages to check layout and verify page counts.</p></article>
+        <article><h3>Make scans searchable</h3><p>Add a searchable text layer with optional OCR. English and Simplified Chinese were verified in local acceptance.</p></article>
+      </div>
+    </section>
+
+    <section class="install-panel" id="install" aria-labelledby="install-title">
+      <div class="wrap section install-grid">
+        <div>
+          <h2 id="install-title">Install on Windows</h2>
+          <p>Use a local Windows Codex session. Native PDF export requires the corresponding activated desktop Office app.</p>
+          <p>Verify the download against <code>SHA256SUMS.txt</code>, then extract the ZIP to a permanent directory. Run these commands from the extracted root using a Codex CLI version with local plugin support.</p>
+          <p><a href="https://github.com/PeterZhao888/OfficeFlow/blob/v1.0.0/plugins/officeflow/INSTALL.md">Full installation and uninstall guide</a></p>
+        </div>
+        <div>
+          <pre><code>codex plugin marketplace add .
+codex plugin add officeflow@officeflow-windows
+$scripts = '.\plugins\officeflow\skills\office-workflow\scripts'
+powershell.exe -NoProfile -File "$scripts\Initialize-OfficeFlow.ps1"</code></pre>
+          <p>Review the dependency plan and approve any downloads you need. Then open a new local thread and select <strong>Office Workflow</strong>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a href="index.html">OfficeFlow</a>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+        <a href="https://github.com/PeterZhao888/OfficeFlow/blob/v1.0.0/LICENSE">Apache-2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

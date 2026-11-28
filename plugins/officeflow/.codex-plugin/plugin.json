@@ -1,0 +1,47 @@
+{
+  "name": "officeflow",
+  "version": "1.0.0",
+  "description": "Edit Office files, export native Office PDFs, and process and check PDFs in a local Windows workspace.",
+  "author": {
+    "name": "OfficeFlow"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "office",
+    "pdf",
+    "ocr",
+    "windows",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "OfficeFlow",
+    "shortDescription": "Office and PDF on Windows",
+    "longDescription": "Edit and validate Word, Excel, and PowerPoint files with OfficeCLI. Export single files or batches using your installed desktop Microsoft Office apps. Merge, split, rotate, compress, watermark, extract, render, and check PDFs. Add searchable text to English and Chinese scans. The initializer detects dependencies and offers to install missing items. Requires a local Windows executor.",
+    "developerName": "OfficeFlow",
+    "category": "Productivity",
+    "capabilities": [
+      "Office editing and validation",
+      "Native Office PDF export",
+      "PDF processing and visual checks",
+      "English and Chinese OCR"
+    ],
+    "defaultPrompt": [
+      "Export my Office documents as separate PDFs and check the pagination.",
+      "Merge my cover and report in that order and verify the page count.",
+      "Make my English and Simplified Chinese scan searchable and save a new PDF."
+    ],
+    "brandColor": "#176354",
+    "brandColorDark": "#6DE3B2",
+    "composerIcon": "./assets/officeflow.svg",
+    "logo": "./assets/officeflow.svg"
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "release_notes": "Standalone native Office export, batch conversion, expanded PDF operations, and Windows dependency checks."
+      }
+    }
+  }
+}

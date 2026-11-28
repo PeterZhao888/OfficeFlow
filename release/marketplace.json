@@ -1,0 +1,20 @@
+{
+  "name": "officeflow-windows",
+  "interface": {
+    "displayName": "OfficeFlow for Windows"
+  },
+  "plugins": [
+    {
+      "name": "officeflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/officeflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
