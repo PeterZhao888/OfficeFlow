@@ -1,10 +1,16 @@
-<img src="plugins/officeflow/assets/officeflow.svg" alt="OfficeFlow 项目图标" width="88" height="88">
+<img src="docs/assets/officeflow-icon.png" alt="OfficeFlow 项目图标" width="88" height="88">
+
+*OfficeFlow 项目图标*
 
 # OfficeFlow
 
 OfficeFlow 是面向 Windows 本地 Codex 会话的 Office 和 PDF 插件。它通过 OfficeCLI 创建、编辑和验证 Word、Excel、PowerPoint 文件，通过已安装并激活的桌面 Microsoft Office 原生导出 PDF，并提供 PDF 合并、拆分、旋转、无损压缩、水印、文字提取、渲染及质量检查。安装可选 OCR 依赖后，可为英文和简体中文扫描件添加可搜索文字层。
 
 [English](README.md) · [下载 v1.0.0](https://github.com/PeterZhao888/OfficeFlow/releases/tag/v1.0.0) · [完整中文说明](plugins/officeflow/README.zh-CN.md) · [安装指南](plugins/officeflow/INSTALL.md)
+
+[![OfficeFlow 的 PDF 导出、批量处理、PDF 工具、OCR 和质量检查功能](docs/assets/officeflow-preview.png)](docs/assets/officeflow-preview.png)
+
+*OfficeFlow 功能一览*
 
 ## Demo 演示
 
@@ -24,9 +30,11 @@ OfficeFlow 是面向 Windows 本地 Codex 会话的 Office 和 PDF 插件。它�
 
 ### 对照检查原生导出的排版
 
-并排查看 Word 报告与导出的 PDF，可以看到这一页保留了原文的标题、段落布局和表格样式。
+在演示中，导出的 PDF 页面保留了 Word 原稿的标题、段落布局和表格样式。
 
-[![Word 报告与原生导出 PDF 的排版对照](docs/assets/demo-fidelity.png)](docs/assets/demo-fidelity.png)
+[![左侧为 Word 报告，右侧为 PDF，便于对照页面排版](docs/assets/officeflow-word-vs-pdf.png)](docs/assets/officeflow-word-vs-pdf.png)
+
+*Word 原稿与原生导出 PDF 的排版对照示意*
 
 ### 查看自动化质量检查结果
 

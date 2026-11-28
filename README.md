@@ -1,4 +1,6 @@
-<img src="plugins/officeflow/assets/officeflow.svg" alt="OfficeFlow project icon" width="88" height="88">
+<img src="docs/assets/officeflow-icon.png" alt="OfficeFlow project icon" width="88" height="88">
+
+*OfficeFlow project icon*
 
 # OfficeFlow
 
@@ -16,6 +18,10 @@ Edit Word, Excel, and PowerPoint documents, convert them to PDF through desktop 
 | Native PDF export | Use your activated desktop Office apps to export one file or a batch. The exporter opens sources read-only and writes each PDF to a new destination. |
 | PDF processing and review | Merge, split, rotate, compress losslessly, add watermarks, extract UTF-8 text, render PNGs, and verify page count and visual content. |
 | Searchable scans | Add a searchable text layer with the optional OCR dependencies. English and Simplified Chinese were verified in local acceptance. |
+
+[![Overview of OfficeFlow PDF export, batch processing, PDF tools, OCR, and quality checks](docs/assets/officeflow-preview.png)](docs/assets/officeflow-preview.png)
+
+*OfficeFlow workflow overview*
 
 ## Demo
 
@@ -35,9 +41,11 @@ Ask OfficeFlow to export the Word, Excel, and PowerPoint files in a folder throu
 
 ### Compare native export fidelity
 
-The Word report and its PDF appear side by side. The exported page preserves the headings, paragraph layout, and table formatting shown in Word.
+In the demo, the exported page preserves the headings, paragraph layout, and table formatting shown in Word.
 
-[![Side-by-side view of the Word report and its native PDF export](docs/assets/demo-fidelity.png)](docs/assets/demo-fidelity.png)
+[![Word report on the left and PDF on the right for a side-by-side layout comparison](docs/assets/officeflow-word-vs-pdf.png)](docs/assets/officeflow-word-vs-pdf.png)
+
+*Illustrated comparison of the Word original and its native PDF export*
 
 ### Review automated quality checks
 
